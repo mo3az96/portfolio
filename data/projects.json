@@ -1,0 +1,2083 @@
+{
+ "profile": {
+  "name": "Moaz Mohamed",
+  "github": "https://github.com/mo3az96",
+  "email": "",
+  "linkedin": "",
+  "cv": ""
+ },
+ "projects": [
+  {
+   "slug": "tara",
+   "name": "TARA Bay",
+   "category": "Platforms & tools",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Product site for a restaurant and café management system: QR menus, table ordering and branch control.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 0,
+   "nameAr": "تارا باي",
+   "featured": 1
+  },
+  {
+   "slug": "mazadat",
+   "name": "Mazadat",
+   "category": "Platforms & tools",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Online auctions for real estate and vehicles in Riyadh, with live countdowns and bidding cards.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 9,
+   "nameAr": "مزادات"
+  },
+  {
+   "slug": "edf3ly",
+   "name": "Edf3ly",
+   "category": "Platforms & tools",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Sign-in and account screens for a personal payments and transactions app.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 518,
+   "nameAr": "إدفعلي"
+  },
+  {
+   "slug": "tahkeenW",
+   "name": "Tahkeem",
+   "category": "Platforms & tools",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Online arbitration platform with case requests, counters and a lawyer-facing dashboard entry.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 27,
+   "nameAr": "تحكيم"
+  },
+  {
+   "slug": "tarsya",
+   "name": "Tarsya",
+   "category": "Platforms & tools",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Helps companies find and win tenders on Saudi government procurement platforms.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 36,
+   "nameAr": "ترسية"
+  },
+  {
+   "slug": "amalhor",
+   "name": "Amal Hor",
+   "category": "Platforms & tools",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Freelance marketplace home page: post a project, hire freelancers, pay safely.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 45,
+   "nameAr": "عمل حر"
+  },
+  {
+   "slug": "adx",
+   "name": "ADX",
+   "category": "Platforms & tools",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Self-serve booking for digital billboard ads across Saudi cities, starting from 10 SAR.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 50
+  },
+  {
+   "slug": "yasir",
+   "name": "Yasir",
+   "category": "Platforms & tools",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Product site for a mobile point-of-sale and fleet management suite.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 55,
+   "nameAr": "يسير"
+  },
+  {
+   "slug": "uwaffer",
+   "name": "Uwaffer",
+   "category": "Platforms & tools",
+   "year": 2026,
+   "dir": "ltr",
+   "desc": "Coupons and deals site for the Gulf: store pages, coupon reveal and category browsing.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 59,
+   "nameAr": "يوفر",
+   "featured": 2
+  },
+  {
+   "slug": "5sm",
+   "name": "Coupon 5sm",
+   "category": "Platforms & tools",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Discount codes for popular Gulf online stores, with daily deals and store directory.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 562,
+   "nameAr": "كوبون خصم"
+  },
+  {
+   "slug": "per",
+   "name": "Per Followers",
+   "category": "Platforms & tools",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Ordering site for social media growth packages across TikTok, Instagram and Facebook.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 565
+  },
+  {
+   "slug": "aradi",
+   "name": "Aradi",
+   "category": "Platforms & tools",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Real estate portal for land listings with advanced search by city, area and price.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 68,
+   "nameAr": "أراضي"
+  },
+  {
+   "slug": "museum",
+   "name": "Our Museums",
+   "category": "Platforms & tools",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Directory of Saudi museums with search by region and city.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 71,
+   "nameAr": "متاحفنا"
+  },
+  {
+   "slug": "yallapay",
+   "name": "Yalla Pay",
+   "category": "Platforms & tools",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Buy digital gift cards for online stores, paid with any local method.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery"
+   ],
+   "order": 574
+  },
+  {
+   "slug": "haflah",
+   "name": "Alhaflah",
+   "category": "App landing pages",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Landing page for an app that books party suppliers: decor, photography, catering and planning.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper",
+    "AOS"
+   ],
+   "order": 1,
+   "nameAr": "الحفلة"
+  },
+  {
+   "slug": "ezhal",
+   "name": "Ezhal",
+   "category": "App landing pages",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Landing page for a drinking-water delivery app, scheduled to the customer's door.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper",
+    "AOS"
+   ],
+   "order": 10
+  },
+  {
+   "slug": "sorriso",
+   "name": "Sorriso",
+   "category": "App landing pages",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Landing page for a beauty booking app connecting customers with salons and freelancers.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper",
+    "AOS"
+   ],
+   "order": 19,
+   "nameAr": "سوريزو"
+  },
+  {
+   "slug": "nitro",
+   "name": "Nitro PT",
+   "category": "App landing pages",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Landing page for a personal training and nutrition app, with plans, results and FAQs.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 28,
+   "featured": 5
+  },
+  {
+   "slug": "garage",
+   "name": "Garage Plus",
+   "category": "App landing pages",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Landing page for an app that brings car workshops and services together.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 37,
+   "nameAr": "جراج بلس"
+  },
+  {
+   "slug": "masti",
+   "name": "Masti",
+   "category": "App landing pages",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Landing page for a healthy lifestyle app, with feature tour and store links.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 46,
+   "nameAr": "ماستي"
+  },
+  {
+   "slug": "baqila",
+   "name": "Baqila",
+   "category": "App landing pages",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Landing page for a fresh vegetables and fruit delivery app.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 51,
+   "nameAr": "بقلة"
+  },
+  {
+   "slug": "kora",
+   "name": "Kora Station",
+   "category": "App landing pages",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Landing page for a football academy app for young players.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 56,
+   "nameAr": "كورة ستيشن"
+  },
+  {
+   "slug": "FVR",
+   "name": "FVR Class",
+   "category": "Education",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Virtual-reality classroom platform for Saudi schools, with teacher and student flows.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 2,
+   "nameAr": "فصل الواقع الافتراضي"
+  },
+  {
+   "slug": "almanara",
+   "name": "Almanara Academy",
+   "category": "Education",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Tutoring academy site covering every school stage, with programs and news.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 11,
+   "nameAr": "المنارة أكاديمي"
+  },
+  {
+   "slug": "mostaqpal",
+   "name": "Mustaqbal Institute",
+   "category": "Education",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Training institute site in Dubai with course catalogue and registration.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 20,
+   "nameAr": "معهد المستقبل"
+  },
+  {
+   "slug": "masartech",
+   "name": "Masartech",
+   "category": "Education",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Landing page for a cybersecurity bootcamp: CompTIA tracks, schedule and sign-up.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "order": 29,
+   "nameAr": "مسارتك"
+  },
+  {
+   "slug": "manjam",
+   "name": "Manjam",
+   "category": "Education",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Event page for a hands-on workshop on analysing customer data.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 538,
+   "nameAr": "منجم"
+  },
+  {
+   "slug": "y",
+   "name": "Yanabea",
+   "category": "Education",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Training and leadership development company site.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 47,
+   "nameAr": "ينابيع"
+  },
+  {
+   "slug": "next",
+   "name": "NEXT",
+   "category": "Education",
+   "year": 2022,
+   "dir": "ltr",
+   "desc": "Career training hub for students, professionals and companies.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 52
+  },
+  {
+   "slug": "tmoono",
+   "name": "Tmoono",
+   "category": "Health & beauty",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Medical booking site: find a doctor by specialty and book lab tests.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 3,
+   "nameAr": "تمونوا"
+  },
+  {
+   "slug": "genova",
+   "name": "Genova Medical Center",
+   "category": "Health & beauty",
+   "year": 2023,
+   "dir": "ltr",
+   "desc": "Dental clinic site with services, doctors and appointment booking.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 12
+  },
+  {
+   "slug": "gulf",
+   "name": "Gulf Neo Care",
+   "category": "Health & beauty",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Neonatal and healthcare supplies company in Saudi Arabia.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 21
+  },
+  {
+   "slug": "calla",
+   "name": "Calla",
+   "category": "Health & beauty",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Beauty and skin care center with services and booking.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 30,
+   "nameAr": "كالا"
+  },
+  {
+   "slug": "tahwad",
+   "name": "Tahwad Medical",
+   "category": "Health & beauty",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Medical services company site.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 39,
+   "nameAr": "تهواد الطبية"
+  },
+  {
+   "slug": "tea_world",
+   "name": "Tea World",
+   "category": "Food, travel & events",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Tea house brand with menu, branches and story, in a warm photographic style.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 4,
+   "nameAr": "عالم الشاي",
+   "featured": 6
+  },
+  {
+   "slug": "shashlik",
+   "name": "Shashlik",
+   "category": "Food, travel & events",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Turkish restaurant site with a full illustrated menu.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 13,
+   "nameAr": "شاشلك"
+  },
+  {
+   "slug": "hafawah",
+   "name": "Hafawah Suites",
+   "category": "Food, travel & events",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Hotel suites in Madinah with room search and booking.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 22,
+   "nameAr": "أجنحة حفاوة"
+  },
+  {
+   "slug": "lavie",
+   "name": "Lavie Tours",
+   "category": "Food, travel & events",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Travel agency with trip search, programs and offers.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 31,
+   "nameAr": "لافي"
+  },
+  {
+   "slug": "propsBox",
+   "name": "Props Box",
+   "category": "Food, travel & events",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Photo booth and event entertainment rentals.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 40,
+   "nameAr": "بروبس بوكس"
+  },
+  {
+   "slug": "kfalat",
+   "name": "Kfalat",
+   "category": "Charities",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Sponsorship platform for orphans and families, with projects and progress.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 5,
+   "nameAr": "كفالات"
+  },
+  {
+   "slug": "ataa",
+   "name": "A'taa",
+   "category": "Charities",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Charity association site with impact numbers, projects and news.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 14,
+   "nameAr": "عطاء"
+  },
+  {
+   "slug": "tadbeer",
+   "name": "Tadbeer",
+   "category": "Charities",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Food preservation charity in Madinah, with video hero and donation paths.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 23,
+   "nameAr": "جمعية تدبير"
+  },
+  {
+   "slug": "khair",
+   "name": "Khair",
+   "category": "Charities",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Charity portal for donations and volunteering.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 32,
+   "nameAr": "خير"
+  },
+  {
+   "slug": "manazel-wp",
+   "name": "Manazel",
+   "category": "Charities",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Housing charity with SMS donation campaigns and programs.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 41,
+   "nameAr": "جمعية منازل"
+  },
+  {
+   "slug": "tiqny",
+   "name": "Tiqny",
+   "category": "Media & personal",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Arabic tech news magazine with dense, ad-ready layouts.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 6,
+   "nameAr": "تقني"
+  },
+  {
+   "slug": "wiki",
+   "name": "Wikidowen",
+   "category": "Media & personal",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Initiative to grow Arabic content on Wikipedia.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 15,
+   "nameAr": "ويكي دون"
+  },
+  {
+   "slug": "wali",
+   "name": "Prof. Abdulaziz Wali",
+   "category": "Media & personal",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Personal site for a historian: articles, books and research.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 24
+  },
+  {
+   "slug": "ayman",
+   "name": "Ayman Kaddoura",
+   "category": "Media & personal",
+   "year": 2023,
+   "dir": "ltr",
+   "desc": "Personal brand site for a social media specialist.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 33
+  },
+  {
+   "slug": "Autofandi",
+   "name": "Autofandi",
+   "category": "Media & personal",
+   "year": 2019,
+   "dir": "rtl",
+   "desc": "Car news, reviews and prices with search by make and model.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 42,
+   "nameAr": "أوتوفندي"
+  },
+  {
+   "slug": "al_rajhi",
+   "name": "Al Rajhi",
+   "category": "Company sites",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Corporate site led by news, with awards, partnerships and group companies.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 7
+  },
+  {
+   "slug": "first_axes",
+   "name": "First Axes",
+   "category": "Company sites",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Engineering consultancy covering design, supervision and licensing under one roof.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 16,
+   "featured": 3
+  },
+  {
+   "slug": "eirad",
+   "name": "Eirad Holding",
+   "category": "Company sites",
+   "year": 2025,
+   "dir": "ltr",
+   "desc": "Holding company site with group companies, news and careers.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 25
+  },
+  {
+   "slug": "raqmanah",
+   "name": "Raqmanah",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Digital transformation company with services and product showcase.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 34,
+   "nameAr": "رقمنة"
+  },
+  {
+   "slug": "ssac",
+   "name": "SSAC",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Saudi Sports Arbitration Center with news, services and e-services.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 43,
+   "nameAr": "مركز التحكيم الرياضي"
+  },
+  {
+   "slug": "GBCC",
+   "name": "GBCC",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "ltr",
+   "desc": "Customs clearance and logistics company.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 48
+  },
+  {
+   "slug": "qmtalhrm",
+   "name": "Qemmat Al Haram",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Land surveying company with services and projects.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 53,
+   "nameAr": "قمة الهرم"
+  },
+  {
+   "slug": "absher",
+   "name": "Absher Consulting",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Management consultancy with a quick-request form in the hero.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 57,
+   "nameAr": "أبشر"
+  },
+  {
+   "slug": "alkhomri",
+   "name": "Alkhomri",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Transport company running Umrah and Hajj bus fleets.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 60,
+   "nameAr": "شركة الخمري"
+  },
+  {
+   "slug": "stech",
+   "name": "S.TECH",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Security systems, networks and smart-home installer.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 63
+  },
+  {
+   "slug": "tac",
+   "name": "TAC",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Air conditioning sales, maintenance and site-visit requests.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 66
+  },
+  {
+   "slug": "elevators",
+   "name": "Sandat Al Khaleej",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Elevator installation and maintenance company.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 69,
+   "nameAr": "ساندات الخليج"
+  },
+  {
+   "slug": "arkan",
+   "name": "Arkan Al Madinah",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Multidisciplinary engineering consultants.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 72,
+   "nameAr": "أركان المدينة"
+  },
+  {
+   "slug": "infinite",
+   "name": "Infinite Design",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Interior design studio with portfolio and services.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 75,
+   "nameAr": "انفينيتي"
+  },
+  {
+   "slug": "soufi",
+   "name": "Al Soufi Tiles",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Tile factory with products, news and contact.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 77,
+   "nameAr": "الصوفي"
+  },
+  {
+   "slug": "preature",
+   "name": "Preature",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Web design and development agency.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 79,
+   "nameAr": "بريتشر"
+  },
+  {
+   "slug": "tmdeedat",
+   "name": "Tmdeedat",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Contracting company for technical installations.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 81,
+   "nameAr": "تمديدات تقنية"
+  },
+  {
+   "slug": "isco",
+   "name": "ISCO",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Integrated solutions for poultry projects.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 83,
+   "nameAr": "إسكو"
+  },
+  {
+   "slug": "saudia",
+   "name": "Saudia Host",
+   "category": "Company sites",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Agency helping merchants launch and grow online stores.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 85,
+   "nameAr": "استضافة السعودية"
+  },
+  {
+   "slug": "bnaa",
+   "name": "Al Bnaa Al Aala",
+   "category": "Company sites",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "General contracting company with projects.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 87,
+   "nameAr": "البناء الأعلى"
+  },
+  {
+   "slug": "hajer",
+   "name": "Al Hajer Logistics",
+   "category": "Company sites",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Saudi logistics and freight company.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 89,
+   "nameAr": "الهجر"
+  },
+  {
+   "slug": "mcit",
+   "name": "Emerging Tech Program",
+   "category": "Company sites",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Government program page on emerging technologies and target sectors.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "Swiper"
+   ],
+   "order": 591
+  },
+  {
+   "slug": "alkhana",
+   "name": "Alkhana Net",
+   "category": "Company sites",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Digital marketing agency with work and services.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 93,
+   "nameAr": "الخانة نت"
+  },
+  {
+   "slug": "ray",
+   "name": "Ray Investment",
+   "category": "Company sites",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Venture investment company backing early-stage projects.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 95
+  },
+  {
+   "slug": "roh",
+   "name": "Roh Media",
+   "category": "Company sites",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Digital marketing agency with plans and services.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 97
+  },
+  {
+   "slug": "tasned",
+   "name": "Tasned",
+   "category": "Company sites",
+   "year": 2021,
+   "dir": "ltr",
+   "desc": "Creative digital agency, in English.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 99
+  },
+  {
+   "slug": "AFM",
+   "name": "AFM",
+   "category": "Company sites",
+   "year": 2021,
+   "dir": "ltr",
+   "desc": "Facility management company in Cairo, part of DORRA Group.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 101
+  },
+  {
+   "slug": "saud",
+   "name": "Saudconsult",
+   "category": "Company sites",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Engineering and design firm with 50+ years of projects.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 103
+  },
+  {
+   "slug": "mohame",
+   "name": "Al Mohammadi Law Office",
+   "category": "Company sites",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Law firm with practice areas and video intro.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 105,
+   "nameAr": "مكتب المحمادي"
+  },
+  {
+   "slug": "SD",
+   "name": "Standard Dimensions",
+   "category": "Company sites",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Engineering consultancy office.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 107,
+   "nameAr": "الأبعاد القياسية"
+  },
+  {
+   "slug": "Deltaview",
+   "name": "Deltaview",
+   "category": "Company sites",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Real estate developer with towers and compounds.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 109,
+   "nameAr": "دلتا فيو"
+  },
+  {
+   "slug": "gegraph",
+   "name": "Gegraph",
+   "category": "Company sites",
+   "year": 2024,
+   "dir": "ltr",
+   "desc": "Branding studio site with bold, full-bleed visuals.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper",
+    "GSAP",
+    "AOS"
+   ],
+   "order": 111,
+   "featured": 4
+  },
+  {
+   "slug": "tasawk",
+   "name": "Tasawk",
+   "category": "Company sites",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Agency building online stores, apps and websites since 2009.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 113,
+   "nameAr": "تسوق"
+  },
+  {
+   "slug": "lia",
+   "name": "Lia",
+   "category": "E-commerce",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Gifts store for flowers, perfume and abayas.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 8
+  },
+  {
+   "slug": "shorfaStore2",
+   "name": "Shorfa Store",
+   "category": "E-commerce",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Electronics and home store with category sidebar.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 17
+  },
+  {
+   "slug": "roknAlemlak",
+   "name": "Rokn Alemlak",
+   "category": "E-commerce",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Military uniforms and gear store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 26,
+   "nameAr": "ركن العملاق"
+  },
+  {
+   "slug": "baseera",
+   "name": "Baseera",
+   "category": "E-commerce",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Children's philosophy books store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 35,
+   "nameAr": "بصيرة"
+  },
+  {
+   "slug": "Start-Market",
+   "name": "Start Market",
+   "category": "E-commerce",
+   "year": 2025,
+   "dir": "rtl",
+   "desc": "Electronics marketplace with icon categories.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 44,
+   "nameAr": "بداية التسوق"
+  },
+  {
+   "slug": "inizio",
+   "name": "Inizio",
+   "category": "E-commerce",
+   "year": 2024,
+   "dir": "ltr",
+   "desc": "Italian hair and skin care brand store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 49
+  },
+  {
+   "slug": "tcf",
+   "name": "TCF",
+   "category": "E-commerce",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Furniture store with instalment payments.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 54
+  },
+  {
+   "slug": "kaserAltameez",
+   "name": "Kaser Altameez",
+   "category": "E-commerce",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Phones and electronics store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 58,
+   "nameAr": "كاسر التميز"
+  },
+  {
+   "slug": "lemonStore",
+   "name": "Lemon",
+   "category": "E-commerce",
+   "year": 2024,
+   "dir": "rtl",
+   "desc": "Pharmacy and beauty store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 61,
+   "nameAr": "ليمون"
+  },
+  {
+   "slug": "volo",
+   "name": "Volo",
+   "category": "E-commerce",
+   "year": 2023,
+   "dir": "rtl",
+   "desc": "Fresh produce store with packing services.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 64,
+   "nameAr": "فولو"
+  },
+  {
+   "slug": "nylon",
+   "name": "Nylon",
+   "category": "E-commerce",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Disposable and packaging products store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 67,
+   "nameAr": "نايلون"
+  },
+  {
+   "slug": "onecard",
+   "name": "OneCard",
+   "category": "E-commerce",
+   "year": 2022,
+   "dir": "rtl",
+   "desc": "Digital cards store for games, iTunes and mobile credit.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 70,
+   "nameAr": "ون كارد"
+  },
+  {
+   "slug": "AG",
+   "name": "Saudi Markets",
+   "category": "E-commerce",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Online supermarket.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 73,
+   "nameAr": "الأسواق السعودية"
+  },
+  {
+   "slug": "novell",
+   "name": "Novell Coffee",
+   "category": "E-commerce",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Italian coffee and capsules store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 76
+  },
+  {
+   "slug": "alemany",
+   "name": "Alemany",
+   "category": "E-commerce",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Catalan honey store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 78
+  },
+  {
+   "slug": "visiondu",
+   "name": "Visiondu",
+   "category": "E-commerce",
+   "year": 2021,
+   "dir": "rtl",
+   "desc": "Gifts, honey and car accessories store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 80
+  },
+  {
+   "slug": "OB",
+   "name": "Ornella Boutique",
+   "category": "E-commerce",
+   "year": 2021,
+   "dir": "ltr",
+   "desc": "Fashion boutique, editorial layout, in English.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 82
+  },
+  {
+   "slug": "atar",
+   "name": "Alattarji",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Luxury perfume store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 84,
+   "nameAr": "العطرجي"
+  },
+  {
+   "slug": "mugla",
+   "name": "Mugla Optical",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Eyewear store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 86,
+   "nameAr": "مقلة للبصريات"
+  },
+  {
+   "slug": "tic",
+   "name": "TicBook",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "College textbooks store with course search.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 88
+  },
+  {
+   "slug": "salsabil",
+   "name": "Salsabil",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Water purification systems store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 90,
+   "nameAr": "سلسبيل"
+  },
+  {
+   "slug": "game",
+   "name": "New Game",
+   "category": "E-commerce",
+   "year": 2021,
+   "dir": "ltr",
+   "desc": "Egyptian and Arabian board games store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 92
+  },
+  {
+   "slug": "kiko",
+   "name": "Kiko",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Kids toys and baby store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 94
+  },
+  {
+   "slug": "najranWP",
+   "name": "Qafilat Najran",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Arabic coffee, wheat and flour store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 96,
+   "nameAr": "قافلة نجران"
+  },
+  {
+   "slug": "Qashwa",
+   "name": "Qashwa",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Perfumes and oud store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 98,
+   "nameAr": "قشوة"
+  },
+  {
+   "slug": "sleep",
+   "name": "Sleep Cool",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Mattresses and bedding store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 100
+  },
+  {
+   "slug": "abajorh",
+   "name": "Abajorh",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Furniture and home store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 102,
+   "nameAr": "اباجورة"
+  },
+  {
+   "slug": "vlord",
+   "name": "Vlord",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Home appliances and AC store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 104
+  },
+  {
+   "slug": "souq",
+   "name": "Souq Tools",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Tools and equipment store.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 106,
+   "nameAr": "سوق العدد"
+  },
+  {
+   "slug": "kaza",
+   "name": "Kaza Mart",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Furniture store, in English.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 108
+  },
+  {
+   "slug": "sy",
+   "name": "Swaar Yaqoot",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Jewellery store, in English.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 110
+  },
+  {
+   "slug": "shubra",
+   "name": "Shubra Altaif",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "rtl",
+   "desc": "Online supermarket in Taif.",
+   "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 112,
+   "nameAr": "شبرا الطائف"
+  },
+  {
+   "slug": "M",
+   "name": "M Gallery",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Abaya and modest fashion store, in English.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel"
+   ],
+   "order": 114
+  },
+  {
+   "slug": "SB",
+   "name": "Saudi Brands",
+   "category": "E-commerce",
+   "year": 2020,
+   "dir": "ltr",
+   "desc": "Abaya designers marketplace.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 115
+  },
+  {
+   "slug": "ledson",
+   "name": "Leds On",
+   "category": "E-commerce",
+   "year": 2019,
+   "dir": "rtl",
+   "desc": "Lighting store.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Owl Carousel",
+    "AOS"
+   ],
+   "order": 116,
+   "nameAr": "ليدز أون"
+  }
+ ]
+}

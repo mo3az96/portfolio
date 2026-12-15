@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moaz Mohamed, full-stack developer</title>
+  <meta name="description" content="Moaz Mohamed is a senior full-stack developer (React & Laravel) in Mansoura, Egypt. A portfolio of client websites built in Arabic and English since 2019." />
+  <meta property="og:title" content="Moaz Mohamed, full-stack developer" />
+  <meta property="og:description" content="Client websites built in Arabic and English since 2019." />
+  <meta property="og:image" content="shots/og.jpg" />
+  <meta name="theme-color" content="#14213D" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/readex-pro-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to the work</a>
+
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Moaz Mohamed, back to top">
+      <span class="mark-glyph" aria-hidden="true">م</span>
+      <span>Moaz Mohamed</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#selected">Selected</a>
+      <a href="#work">All work</a>
+      <a href="#about">About</a>
+      <a class="contact-link" data-contact="primary" href="https://github.com/mo3az96">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">
+          <span class="h-en">I build the web in both directions.</span>
+          <span class="h-ar" lang="ar" dir="rtl">أبني الويب في الاتجاهين.</span>
+        </h1>
+        <p class="lede">
+          Senior full-stack developer in Mansoura, Egypt. React on the front, Laravel on the back.
+          Since 2019 I've built well over a hundred websites for companies in Saudi Arabia,
+          the Gulf and Egypt, in Arabic and in English. Here are the ones I'd show you first.
+        </p>
+        <p class="hero-actions">
+          <a class="btn" href="#work">Browse the work</a>
+          <a class="btn btn-quiet" href="https://github.com/mo3az96">GitHub profile</a>
+        </p>
+      </div>
+
+      <div class="streams" aria-hidden="true">
+        <div class="stream stream-ltr">
+          <span class="stream-label">English, left to right</span>
+          <div class="stream-track" data-stream="ltr"></div>
+        </div>
+        <div class="stream stream-rtl">
+          <span class="stream-label" lang="ar" dir="rtl">عربي، من اليمين لليسار</span>
+          <div class="stream-track" data-stream="rtl"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="selected" class="selected" aria-labelledby="selected-title">
+      <div class="section-head">
+        <h2 id="selected-title">Selected work</h2>
+        <p>Recent builds, shown on desktop and phone. Arabic projects read from the right, so they're laid out that way too.</p>
+      </div>
+      <div class="selected-list" data-selected></div>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">All work</h2>
+        <p>Every project here is live, loads without errors and works on a phone. Open one to scroll the full page.</p>
+      </div>
+
+      <div class="filters" role="search">
+        <div class="chips" data-chips role="group" aria-label="Filter by type"></div>
+        <div class="filters-row">
+          <div class="seg" role="group" aria-label="Filter by language">
+            <button type="button" data-dir="all" aria-pressed="true">All</button>
+            <button type="button" data-dir="rtl" aria-pressed="false">Arabic</button>
+            <button type="button" data-dir="ltr" aria-pressed="false">English</button>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">Search projects</span>
+            <input type="search" placeholder="Search by name or type" data-search autocomplete="off" />
+          </label>
+        </div>
+        <p class="result-count" aria-live="polite" data-count-label></p>
+      </div>
+
+      <ul class="grid" data-grid></ul>
+      <p class="empty" data-empty hidden>No project matches that. Clear the search or pick another type.</p>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="about-main">
+        <h2 id="about-title">About</h2>
+        <p>
+          I'm Moaz. I started out turning designs into pixel-tight HTML for agencies in Saudi Arabia, and
+          I still care most about that last stretch: RTL that feels native, not flipped; layouts that hold
+          up on a cheap phone; pages that load fast on a slow connection.
+        </p>
+        <p>
+          These days I work remotely across the whole stack: React apps on the front end,
+          PHP and Laravel APIs and dashboards behind them.
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt>Front end</dt><dd>React, JavaScript, TypeScript, Sass, Bootstrap, jQuery</dd></div>
+        <div><dt>Back end</dt><dd>PHP, Laravel, MySQL, REST APIs</dd></div>
+        <div><dt>Languages</dt><dd>Arabic and English interfaces, RTL and LTR</dd></div>
+        <div><dt>Based in</dt><dd>Mansoura, Egypt, working remotely</dd></div>
+      </dl>
+      <div class="contact" data-contact-list>
+        <a class="btn" href="https://github.com/mo3az96">Find me on GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span data-year></span> Moaz Mohamed. Built by hand, no framework.</p>
+    <a href="https://github.com/mo3az96/portfolio">Source</a>
+  </footer>
+
+  <dialog class="viewer" data-viewer aria-labelledby="viewer-title">
+    <div class="viewer-inner">
+      <div class="viewer-shot">
+        <div class="browser">
+          <div class="browser-bar"><span class="dots" aria-hidden="true"></span><span class="url" data-v-url></span></div>
+          <div class="browser-body" data-v-scroll tabindex="0" aria-label="Full page screenshot, scrollable">
+            <img data-v-full alt="" />
+          </div>
+        </div>
+      </div>
+      <aside class="viewer-info">
+        <button type="button" class="close" data-close aria-label="Close preview">Close</button>
+        <p class="v-meta" data-v-meta></p>
+        <h3 id="viewer-title" data-v-title></h3>
+        <p class="v-name-ar" lang="ar" dir="rtl" data-v-title-ar></p>
+        <p data-v-desc></p>
+        <figure class="phone">
+          <img data-v-mobile alt="" />
+          <figcaption>On a phone</figcaption>
+        </figure>
+        <ul class="tags" data-v-tags></ul>
+        <p class="v-actions">
+          <a class="btn" data-v-live target="_blank" rel="noopener">Open live site</a>
+          <a class="btn btn-quiet" data-v-code target="_blank" rel="noopener">View code</a>
+        </p>
+        <p class="v-nav">
+          <button type="button" data-prev>Previous</button>
+          <button type="button" data-next>Next</button>
+        </p>
+      </aside>
+    </div>
+  </dialog>
+</body>
+</html>
