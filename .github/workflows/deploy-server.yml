@@ -17,7 +17,7 @@ env:
   # The server's own hostname: the FTP certificate is issued for it, not for moazmohamed.com.
   FTP_HOST: leo.primens.one
   # cPanel FTP account whose directory is public_html.
-  FTP_USER: github@moazmohamed.com
+  FTP_USER: moaz@moazmohamed.com
 
 jobs:
   deploy:

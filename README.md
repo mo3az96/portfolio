@@ -10,7 +10,7 @@ Built with React and Vite. Every push to `main` builds the site and deploys it t
 
 In the repo on GitHub, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. After that, every push deploys automatically.
 
-For moazmohamed.com, create an FTP account in cPanel named `github@moazmohamed.com` with the directory set to exactly `public_html`, then save its password as the repository secret `FTP_PASSWORD` (**Settings → Secrets and variables → Actions**).
+For moazmohamed.com, create an FTP account in cPanel named `moaz@moazmohamed.com` with the directory set to exactly `public_html`, then save its password as the repository secret `FTP_PASSWORD` (**Settings → Secrets and variables → Actions**).
 
 ## Run it locally
 

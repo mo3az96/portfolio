@@ -10,6 +10,77 @@
  },
  "projects": [
   {
+   "slug": "airport",
+   "name": "AirChat AI",
+   "category": "Platforms & tools",
+   "year": 2026,
+   "desc": "Admin dashboard for an AI assistant that answers airport passengers on WhatsApp, in Arabic and English. Demo login: super@airport.ai or admin@airport.ai, with any password.",
+   "tags": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "React Query",
+    "Recharts"
+   ],
+   "order": 1,
+   "language": "English",
+   "live": "https://moazmohamed.com/airport/",
+   "code": false
+  },
+  {
+   "slug": "media",
+   "name": "Media Platform",
+   "category": "Platforms & tools",
+   "year": 2026,
+   "desc": "Marketplace for booking studios, camera equipment and production services, with a full client dashboard in Arabic and English.",
+   "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+   ],
+   "order": 2,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/media/",
+   "code": false
+  },
+  {
+   "slug": "coffee-landing",
+   "name": "Motakamel",
+   "category": "App landing pages",
+   "year": 2026,
+   "desc": "Landing page and subscription flow for a workplace drinks-ordering service, in Arabic and English.",
+   "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Motion"
+   ],
+   "order": 3,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/coffee-landing/",
+   "code": false
+  },
+  {
+   "slug": "coffee",
+   "name": "Coffee",
+   "category": "Platforms & tools",
+   "year": 2025,
+   "desc": "Dashboard for ordering drinks at work: menu, cart, orders, companies and support tickets. The demo login is shown on the sign-in page.",
+   "tags": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "React Query",
+    "Recharts"
+   ],
+   "order": -1,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/coffee/",
+   "code": false
+  },
+  {
    "slug": "tara",
    "name": "TARA Bay",
    "category": "Platforms & tools",
