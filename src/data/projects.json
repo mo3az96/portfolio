@@ -10,6 +10,25 @@
  },
  "projects": [
   {
+   "slug": "alweb",
+   "name": "Alweb AI",
+   "category": "Platforms & tools",
+   "year": 2026,
+   "desc": "Marketing site for an AI website builder, in Arabic and English: templates, pricing, tutorials and a blog.",
+   "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Sass",
+    "Bootstrap"
+   ],
+   "order": 0,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/alweb/",
+   "code": false
+  },
+  {
    "slug": "airport",
    "name": "AirChat AI",
    "category": "Platforms & tools",
