@@ -100,6 +100,215 @@
    "code": false
   },
   {
+   "slug": "concept",
+   "name": "The Concept",
+   "category": "Company sites",
+   "year": 2025,
+   "desc": "Real estate and interior design company: projects, packages, property offers and customer accounts.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 5,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/concept/",
+   "code": false
+  },
+  {
+   "slug": "nccc",
+   "name": "NCCC",
+   "category": "Company sites",
+   "year": 2025,
+   "desc": "National contracting company for electromechanical works, with services, projects and an English version.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 6,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/nccc/",
+   "code": false
+  },
+  {
+   "slug": "goldstore",
+   "name": "Sulaiman Al Othaim Jewellery",
+   "category": "E-commerce",
+   "year": 2024,
+   "desc": "Gold and diamond jewellery store in Arabic and English: categories, wishlist, cart, checkout and customer account.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 1,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/goldstore/",
+   "code": false
+  },
+  {
+   "slug": "unicoil",
+   "name": "UNICOIL",
+   "category": "Company sites",
+   "year": 2024,
+   "desc": "Corporate site for a Saudi steel coating manufacturer: products, laboratories, accreditations, news and library.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 2,
+   "language": "English",
+   "live": "https://moazmohamed.com/unicoil/",
+   "code": false
+  },
+  {
+   "slug": "10stars",
+   "name": "Ten Stars",
+   "category": "Food, travel & events",
+   "year": 2024,
+   "desc": "Car rental and chauffeur service with a booking form, fleet, services and dark mode.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 3,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/10stars/",
+   "code": false
+  },
+  {
+   "slug": "nada",
+   "name": "Al Nada Medical",
+   "category": "E-commerce",
+   "year": 2024,
+   "desc": "Online store for medical devices and supplies, with offers, brands and product pages.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 4,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/nada/",
+   "code": false
+  },
+  {
+   "slug": "nahda",
+   "name": "Nahda",
+   "category": "Company sites",
+   "year": 2024,
+   "desc": "Contracting company with an angular layout, project gallery, certificates and dark mode.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 5,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/nahda/",
+   "code": false
+  },
+  {
+   "slug": "wakeb",
+   "name": "Wakeb Web",
+   "category": "Company sites",
+   "year": 2024,
+   "desc": "Web and app design agency: services, portfolio, articles and dark mode.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 6,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/wakeb/",
+   "code": false
+  },
+  {
+   "slug": "sa",
+   "name": "Yinhong House",
+   "category": "Company sites",
+   "year": 2024,
+   "desc": "Prefabricated and container housing manufacturer: products, project cases and an Arabic version.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 7,
+   "language": "English",
+   "live": "https://moazmohamed.com/sa/",
+   "code": false
+  },
+  {
+   "slug": "iv",
+   "name": "IV Print",
+   "category": "Company sites",
+   "year": 2024,
+   "desc": "Office printing and branded stationery, with WhatsApp ordering and an English version.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 8,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/iv/",
+   "code": false
+  },
+  {
+   "slug": "inhub",
+   "name": "In Hub",
+   "category": "Food, travel & events",
+   "year": 2023,
+   "desc": "Tourism magazine covering Saudi cities, world destinations and travel packages.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 1,
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/inhub/",
+   "code": false
+  },
+  {
    "slug": "tara",
    "name": "TARA Bay",
    "category": "Platforms & tools",
@@ -182,7 +391,8 @@
     "Swiper"
    ],
    "order": 36,
-   "language": "Arabic"
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/tarsya/"
   },
   {
    "slug": "amalhor",
@@ -932,7 +1142,8 @@
     "Swiper"
    ],
    "order": 42,
-   "language": "Arabic"
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/autofandi/"
   },
   {
    "slug": "al_rajhi",
