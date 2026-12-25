@@ -290,11 +290,30 @@
    "code": false
   },
   {
+   "slug": "englishcastle",
+   "name": "English Castle",
+   "category": "Education",
+   "year": 2023,
+   "desc": "English language school in Istanbul, with programs, international exams and a student guide.",
+   "tags": [
+    "HTML",
+    "Sass",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "Swiper"
+   ],
+   "order": 1,
+   "language": "English",
+   "live": "https://moazmohamed.com/englishcastle/",
+   "code": false
+  },
+  {
    "slug": "inhub",
    "name": "In Hub",
    "category": "Food, travel & events",
    "year": 2023,
-   "desc": "Tourism magazine covering Saudi cities, world destinations and travel packages.",
+   "desc": "Tourism magazine covering Saudi cities, world destinations, travel packages, photo albums and videos.",
    "tags": [
     "HTML",
     "Sass",
@@ -1457,17 +1476,18 @@
    "name": "Saudia Host",
    "category": "Company sites",
    "year": 2023,
-   "desc": "Agency helping merchants launch and grow online stores.",
+   "desc": "IT and hosting company site with services, plans, products, portfolio and blog.",
    "tags": [
     "HTML",
-    "CSS",
+    "Sass",
     "JavaScript",
     "Bootstrap",
     "jQuery",
     "Swiper"
    ],
    "order": 85,
-   "language": "Arabic"
+   "language": "Arabic",
+   "live": "https://moazmohamed.com/saudiahost/"
   },
   {
    "slug": "bnaa",
