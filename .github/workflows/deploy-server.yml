@@ -1,0 +1,83 @@
+name: Deploy to moazmohamed.com
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never cancel an upload halfway; the next push waits its turn.
+concurrency:
+  group: server
+  cancel-in-progress: false
+
+env:
+  # The server's own hostname: the FTP certificate is issued for it, not for moazmohamed.com.
+  FTP_HOST: leo.primens.one
+  # cPanel FTP account whose directory is public_html.
+  FTP_USER: github@moazmohamed.com
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - id: secret
+        env:
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          if [ -n "$FTP_PASSWORD" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::FTP_PASSWORD secret is not set, so nothing was deployed to moazmohamed.com."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.secret.outputs.ready
+      - uses: actions/setup-node@v4
+        if: steps.secret.outputs.ready
+        with:
+          node-version: 22
+          cache: npm
+      - if: steps.secret.outputs.ready
+        run: npm ci
+      - if: steps.secret.outputs.ready
+        run: npx vite build --base=/
+
+      - name: Upload
+        if: steps.secret.outputs.ready
+        env:
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          # "cd /shots" stops the run if the FTP account points at the wrong folder.
+          # index.html goes after the files it needs; old assets are removed last.
+          # Only assets/ and shots/ are cleaned, so the host's own files are untouched.
+          cat > /tmp/deploy.lftp <<'LFTP'
+          set cmd:fail-exit true
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ssl:verify-certificate true
+          set net:max-retries 3
+          set net:timeout 30
+          open --env-password -u $FTP_USER ftp://$FTP_HOST
+          cd /shots
+          cd /
+          mirror -R --parallel=4 --no-perms dist/assets /assets
+          mirror -R --parallel=4 --no-perms --exclude ^assets/ --exclude ^index\.html$ dist /
+          put -O / dist/index.html
+          mirror -R --delete --parallel=4 --no-perms dist/assets /assets
+          mirror -R --delete --parallel=4 --no-perms dist/shots /shots
+          LFTP
+          sed -i "s|\$FTP_USER|$FTP_USER|; s|\$FTP_HOST|$FTP_HOST|" /tmp/deploy.lftp
+          lftp -f /tmp/deploy.lftp
+
+      - name: Check the live site
+        if: steps.secret.outputs.ready
+        run: |
+          curl -fsS --retry 3 "https://moazmohamed.com/?v=$GITHUB_SHA" | cmp - dist/index.html
+          for f in $(grep -oE '/assets/[^"]+' dist/index.html); do
+            curl -fsS --retry 3 "https://moazmohamed.com$f" | cmp - "dist$f"
+          done

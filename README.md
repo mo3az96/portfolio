@@ -2,13 +2,15 @@
 
 **From pixel to database.** React on the front, Laravel on the back.
 
-Live: https://mo3az96.github.io/portfolio/
+Live: https://moazmohamed.com/ (also on https://mo3az96.github.io/portfolio/)
 
-Built with React and Vite. Every push to `main` builds the site and deploys it to GitHub Pages (see `.github/workflows/deploy.yml`).
+Built with React and Vite. Every push to `main` builds the site and deploys it to GitHub Pages (`.github/workflows/deploy.yml`) and to moazmohamed.com (`.github/workflows/deploy-server.yml`).
 
 ## One-time setup
 
 In the repo on GitHub, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. After that, every push deploys automatically.
+
+For moazmohamed.com, create an FTP account in cPanel named `github@moazmohamed.com` with the directory set to exactly `public_html`, then save its password as the repository secret `FTP_PASSWORD` (**Settings → Secrets and variables → Actions**).
 
 ## Run it locally
 
