@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import Logo, { Mark } from "./Logo";
 import StackVisual from "./StackVisual";
-import { featured, projects, profile, shot, liveUrl } from "../lib";
+import { featured, profile, shot, liveUrl } from "../lib";
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -38,7 +38,7 @@ export function Hero() {
           Since 2019 I've shipped work for companies across Saudi Arabia, the Gulf and Egypt.
         </p>
         <div className="hero-actions">
-          <a className="btn" href="#work">See {projects.length} live projects</a>
+          <a className="btn" href="#work">See the work</a>
           <a className="btn btn-ghost" href="#contact">Work with me</a>
         </div>
         <ul className="hero-notes" aria-label="At a glance">
@@ -58,7 +58,7 @@ export function Selected({ onOpen }) {
       <div className="wrap">
         <header className="section-head on-dark">
           <h2 id="selected-title">Selected work</h2>
-          <p>Six recent builds, each shown the way most people meet it: on a laptop and on a phone.</p>
+          <p>Six recent builds, from AI products to a national jewellery brand, shown on a laptop and on a phone.</p>
         </header>
         <div className="features">
           {featured.map((p, n) => (

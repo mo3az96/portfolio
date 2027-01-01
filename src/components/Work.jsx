@@ -1,9 +1,88 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { projects, shot, liveUrl, codeUrl } from "../lib";
+import { sections, archive, shot, liveUrl, codeUrl } from "../lib";
 
 const PAGE = 24;
 
+function Tile({ p, list, onOpen, big = false, eager = false }) {
+  return (
+    <li className={`tile ${big ? "tile-big" : ""}`}>
+      <button type="button" onClick={() => onOpen(p.slug, list)} aria-label={`Preview ${p.name}`}>
+        <span className="thumb">
+          <img src={shot(p)} alt="" loading={eager ? "eager" : "lazy"} decoding="async" width="960" height="600" />
+          <span className="thumb-hint">Preview</span>
+        </span>
+        <span className="row">
+          <span className="tile-name">{p.name}</span>
+          <span className="yr">{p.year}</span>
+        </span>
+        {big ? <span className="tile-desc">{p.desc}</span> : <span className="sub">{p.category}</span>}
+      </button>
+    </li>
+  );
+}
+
+/** The curated sections: each one leads with a large tile. */
 export function Work({ onOpen }) {
+  return (
+    <div id="work" className="work">
+      <nav className="section-nav" aria-label="Kinds of work">
+        <div className="wrap section-nav-inner">
+          {sections.map((s) => (
+            <a key={s.id} href={`#${s.id}`}>
+              {s.title} <span>{s.items.length}</span>
+            </a>
+          ))}
+          {archive.length > 0 && <a href="#archive">More projects <span>{archive.length}</span></a>}
+        </div>
+      </nav>
+      {sections.map((s, n) => (
+        <section key={s.id} id={s.id} className="work-section" aria-labelledby={`${s.id}-title`}>
+          <div className="wrap">
+            <header className="section-head">
+              <h2 id={`${s.id}-title`}>{s.title}</h2>
+              <p>{s.intro}</p>
+            </header>
+            <ul className="grid grid-curated">
+              {s.items.map((p, i) => (
+                <Tile key={p.slug} p={p} list={s.items} onOpen={onOpen} big={i === 0} eager={n === 0 && i < 4} />
+              ))}
+            </ul>
+          </div>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+/** Everything else, collapsed by default, with filters. */
+export function Archive({ onOpen }) {
+  const [open, setOpen] = useState(false);
+  if (!archive.length) return null;
+  return (
+    <section id="archive" className="archive" aria-labelledby="archive-title">
+      <div className="wrap">
+        <header className="section-head">
+          <h2 id="archive-title">More projects</h2>
+          <p>
+            {archive.length} more live sites from 2019 onwards: stores, company sites, platforms and landing
+            pages, many built with agencies in Saudi Arabia and Egypt.
+          </p>
+        </header>
+        {open ? (
+          <FilterGrid list={archive} onOpen={onOpen} />
+        ) : (
+          <p className="archive-open">
+            <button type="button" className="btn btn-ghost" onClick={() => setOpen(true)} aria-expanded="false" aria-controls="archive-grid">
+              Show all {archive.length} projects
+            </button>
+          </p>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function FilterGrid({ list, onOpen }) {
   const [cat, setCat] = useState("All");
   const [lang, setLang] = useState("All");
   const [q, setQ] = useState("");
@@ -13,19 +92,19 @@ export function Work({ onOpen }) {
 
   const cats = useMemo(() => {
     const m = {};
-    projects.forEach((p) => (m[p.category] = (m[p.category] || 0) + 1));
-    return [["All", projects.length], ...Object.entries(m).sort((a, b) => b[1] - a[1])];
-  }, []);
+    list.forEach((p) => (m[p.category] = (m[p.category] || 0) + 1));
+    return [["All", list.length], ...Object.entries(m).sort((a, b) => b[1] - a[1])];
+  }, [list]);
 
   const view = useMemo(() => {
     const s = q.trim().toLowerCase();
-    return projects.filter(
+    return list.filter(
       (p) =>
         (cat === "All" || p.category === cat) &&
         (lang === "All" || p.language === lang) &&
         (!s || [p.name, p.category, p.desc, p.slug, ...(p.tags || [])].join(" ").toLowerCase().includes(s))
     );
-  }, [cat, lang, q]);
+  }, [list, cat, lang, q]);
 
   // keep the filters in view when the list gets shorter
   useEffect(() => {
@@ -40,73 +119,52 @@ export function Work({ onOpen }) {
   const shown = view.slice(0, limit);
 
   return (
-    <section id="work" className="work" aria-labelledby="work-title">
-      <div className="wrap">
-        <header className="section-head">
-          <h2 id="work-title">All work</h2>
-          <p>Every project here is live, loads without errors and works on a phone. Open one to scroll through the whole page.</p>
-        </header>
-
-        <div className="filters" ref={filtersRef}>
-          <div className="chips" role="group" aria-label="Filter by type">
-            {cats.map(([c, n]) => (
-              <button key={c} type="button" className="chip" aria-pressed={cat === c} onClick={() => touch(setCat)(c)}>
-                {c} <span>{n}</span>
+    <div id="archive-grid">
+      <div className="filters" ref={filtersRef}>
+        <div className="chips" role="group" aria-label="Filter by type">
+          {cats.map(([c, n]) => (
+            <button key={c} type="button" className="chip" aria-pressed={cat === c} onClick={() => touch(setCat)(c)}>
+              {c} <span>{n}</span>
+            </button>
+          ))}
+        </div>
+        <div className="filters-row">
+          <div className="seg" role="group" aria-label="Filter by site language">
+            {["All", "English", "Arabic"].map((l) => (
+              <button key={l} type="button" aria-pressed={lang === l} onClick={() => touch(setLang)(l)}>
+                {l === "All" ? "All languages" : l}
               </button>
             ))}
           </div>
-          <div className="filters-row">
-            <div className="seg" role="group" aria-label="Filter by site language">
-              {["All", "English", "Arabic"].map((l) => (
-                <button key={l} type="button" aria-pressed={lang === l} onClick={() => touch(setLang)(l)}>
-                  {l === "All" ? "All languages" : l}
-                </button>
-              ))}
-            </div>
-            <label className="search">
-              <span className="visually-hidden">Search projects</span>
-              <input type="search" placeholder="Search by name, type or tech" value={q} onChange={(e) => touch(setQ)(e.target.value)} />
-            </label>
-          </div>
-          <p className="result-count" aria-live="polite">
-            {view.length} {view.length === 1 ? "project" : "projects"}
-          </p>
+          <label className="search">
+            <span className="visually-hidden">Search projects</span>
+            <input type="search" placeholder="Search by name, type or tech" value={q} onChange={(e) => touch(setQ)(e.target.value)} />
+          </label>
         </div>
-
-        {view.length === 0 ? (
-          <p className="empty">
-            No project matches that. <button type="button" className="link" onClick={() => { setQ(""); setCat("All"); setLang("All"); }}>Clear all filters</button>
-          </p>
-        ) : (
-          <ul className="grid">
-            {shown.map((p, i) => (
-              <li className="tile" key={p.slug}>
-                <button type="button" onClick={() => onOpen(p.slug, view)} aria-label={`Preview ${p.name}`}>
-                  <span className="thumb">
-                    <img src={shot(p)} alt="" loading={i < 8 ? "eager" : "lazy"} decoding="async" width="960" height="600" />
-                    <span className="thumb-hint">Preview</span>
-                  </span>
-                  <span className="row">
-                    <span className="tile-name">{p.name}</span>
-                    <span className="yr">{p.year}</span>
-                  </span>
-                  <span className="sub">{p.category}</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        )}
-
-        {view.length > limit && (
-          <p className="more">
-            <button type="button" className="btn btn-ghost" onClick={() => setLimit((l) => l + PAGE)}>
-              Show {Math.min(PAGE, view.length - limit)} more
-            </button>
-            <span>Showing {limit} of {view.length}</span>
-          </p>
-        )}
+        <p className="result-count" aria-live="polite">
+          {view.length} {view.length === 1 ? "project" : "projects"}
+        </p>
       </div>
-    </section>
+
+      {view.length === 0 ? (
+        <p className="empty">
+          No project matches that. <button type="button" className="link" onClick={() => { setQ(""); setCat("All"); setLang("All"); }}>Clear all filters</button>
+        </p>
+      ) : (
+        <ul className="grid">
+          {shown.map((p, i) => <Tile key={p.slug} p={p} list={view} onOpen={onOpen} eager={i < 4} />)}
+        </ul>
+      )}
+
+      {view.length > limit && (
+        <p className="more">
+          <button type="button" className="btn btn-ghost" onClick={() => setLimit((l) => l + PAGE)}>
+            Show {Math.min(PAGE, view.length - limit)} more
+          </button>
+          <span>Showing {limit} of {view.length}</span>
+        </p>
+      )}
+    </div>
   );
 }
 

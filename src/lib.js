@@ -12,6 +12,19 @@ export const featured = projects
   .filter((p) => p.featured)
   .sort((a, b) => a.featured - b.featured);
 
+const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]));
+
+/** Curated sections, in the order they appear on the page. */
+export const sections = (data.sections || []).map((s) => ({
+  ...s,
+  items: s.projects.map((slug) => bySlug[slug]).filter(Boolean),
+}));
+
+const inSection = new Set(sections.flatMap((s) => s.projects));
+
+/** Everything not placed in a section: shown in the collapsible archive. */
+export const archive = projects.filter((p) => !inSection.has(p.slug));
+
 /** kind: "" (card), "full", "m" (phone) */
 export function shot(p, kind = "") {
   const custom = p.images?.[kind || "card"];

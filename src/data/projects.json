@@ -8,6 +8,97 @@
   "linkedin": "",
   "cv": ""
  },
+ "sections": [
+  {
+   "id": "apps",
+   "title": "Web apps & dashboards",
+   "intro": "Products people log into and use every day: AI tools, admin panels, marketplaces and booking platforms.",
+   "projects": [
+    "coffee",
+    "alweb",
+    "airport",
+    "media",
+    "tara",
+    "uwaffer",
+    "mazadat",
+    "tarsya",
+    "FVR"
+   ]
+  },
+  {
+   "id": "company",
+   "title": "Company sites",
+   "intro": "Corporate sites for manufacturers, contractors, agencies and consultancies, most of them bilingual.",
+   "projects": [
+    "concept",
+    "unicoil",
+    "nccc",
+    "gegraph",
+    "first_axes",
+    "nahda",
+    "wakeb",
+    "sa",
+    "saudia",
+    "iv",
+    "ssac",
+    "eirad"
+   ]
+  },
+  {
+   "id": "shops",
+   "title": "Online stores",
+   "intro": "Storefronts built for conversion: categories, product pages, wishlists, carts and checkout.",
+   "projects": [
+    "nada",
+    "goldstore",
+    "lia",
+    "inizio",
+    "roknAlemlak",
+    "baseera",
+    "shorfaStore2",
+    "onecard",
+    "tcf",
+    "kaza",
+    "OB",
+    "novell"
+   ]
+  },
+  {
+   "id": "landing",
+   "title": "Landing pages",
+   "intro": "Single pages with one job: explain an app or service fast and get the sign-up or the download.",
+   "projects": [
+    "coffee-landing",
+    "nitro",
+    "haflah",
+    "sorriso",
+    "ezhal",
+    "garage",
+    "masti",
+    "masartech",
+    "kora"
+   ]
+  },
+  {
+   "id": "sectors",
+   "title": "Education, travel, health & charities",
+   "intro": "Schools, travel magazines, restaurants, clinics and non-profits, each with its own audience and tone.",
+   "projects": [
+    "englishcastle",
+    "inhub",
+    "10stars",
+    "tea_world",
+    "shashlik",
+    "hafawah",
+    "genova",
+    "tmoono",
+    "kfalat",
+    "tadbeer",
+    "almanara",
+    "calla"
+   ]
+  }
+ ],
  "projects": [
   {
    "slug": "alweb",
@@ -26,7 +117,8 @@
    "order": 0,
    "language": "Arabic",
    "live": "https://moazmohamed.com/alweb/",
-   "code": false
+   "code": false,
+   "featured": 1
   },
   {
    "slug": "airport",
@@ -44,7 +136,8 @@
    "order": 1,
    "language": "English",
    "live": "https://moazmohamed.com/airport/",
-   "code": false
+   "code": false,
+   "featured": 2
   },
   {
    "slug": "media",
@@ -61,7 +154,8 @@
    "order": 2,
    "language": "Arabic",
    "live": "https://moazmohamed.com/media/",
-   "code": false
+   "code": false,
+   "featured": 4
   },
   {
    "slug": "coffee-landing",
@@ -154,7 +248,8 @@
    "order": 1,
    "language": "Arabic",
    "live": "https://moazmohamed.com/goldstore/",
-   "code": false
+   "code": false,
+   "featured": 3
   },
   {
    "slug": "unicoil",
@@ -173,7 +268,8 @@
    "order": 2,
    "language": "English",
    "live": "https://moazmohamed.com/unicoil/",
-   "code": false
+   "code": false,
+   "featured": 5
   },
   {
    "slug": "10stars",
@@ -342,8 +438,8 @@
     "Swiper"
    ],
    "order": 0,
-   "featured": 1,
-   "language": "Arabic"
+   "language": "Arabic",
+   "featured": 6
   },
   {
    "slug": "mazadat",
@@ -479,7 +575,6 @@
     "Swiper"
    ],
    "order": 59,
-   "featured": 2,
    "language": "English"
   },
   {
@@ -635,7 +730,6 @@
     "Swiper"
    ],
    "order": 28,
-   "featured": 5,
    "language": "Arabic"
   },
   {
@@ -922,7 +1016,6 @@
     "Swiper"
    ],
    "order": 4,
-   "featured": 6,
    "language": "Arabic"
   },
   {
@@ -1196,7 +1289,6 @@
     "Swiper"
    ],
    "order": 16,
-   "featured": 3,
    "language": "Arabic"
   },
   {
@@ -1709,7 +1801,6 @@
     "AOS"
    ],
    "order": 111,
-   "featured": 4,
    "language": "English"
   },
   {

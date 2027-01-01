@@ -2,21 +2,19 @@
 
 **From pixel to database.** React on the front, Laravel on the back.
 
-Live: https://moazmohamed.com/ (also on https://mo3az96.github.io/portfolio/)
+Live: https://moazmohamed.com/
 
-Built with React and Vite. Every push to `main` builds the site and deploys it to GitHub Pages (`.github/workflows/deploy.yml`) and to moazmohamed.com (`.github/workflows/deploy-server.yml`).
+Built with React and Vite. Every push to `main` builds the site and uploads it to moazmohamed.com over FTP (`.github/workflows/deploy-server.yml`).
 
 ## One-time setup
 
-In the repo on GitHub, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. After that, every push deploys automatically.
-
-For moazmohamed.com, create an FTP account in cPanel named `moaz@moazmohamed.com` with the directory set to exactly `public_html`, then save its password as the repository secret `FTP_PASSWORD` (**Settings → Secrets and variables → Actions**).
+Create an FTP account in cPanel named `moaz@moazmohamed.com` with the directory set to exactly `public_html`, then save its password as the repository secret `FTP_PASSWORD` (**Settings → Secrets and variables → Actions**).
 
 ## Run it locally
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173/portfolio/
+npm run dev        # http://localhost:5173/
 npm run build      # production build in dist/
 ```
 
@@ -68,9 +66,14 @@ public/
    - `"order"`: a lower number shows the project earlier within its year.
    - `"images": { "card": "...", "full": "...", "m": "..." }`: custom image paths, for PNG/JPG or other names.
 
-   `category` is free text. A new category gets its own filter chip automatically.
+   `category` is free text. It's used by the filters in "More projects".
 
-3. Commit and push. The site redeploys in about a minute.
+3. Decide where it shows. At the top of `projects.json`, `sections` lists the curated sections in page order,
+   each with a title, a one-line intro and an ordered list of slugs. The first slug in a section gets the large tile.
+   Add your slug to a section to feature it there; leave it out and it goes into the "More projects" archive.
+   Sections look best with 3, 6, 9 or 12 projects, because the large tile fills the rows evenly.
+
+4. Commit and push. The site redeploys in about a minute.
 
 ## Contact details
 

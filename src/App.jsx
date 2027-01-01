@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { Nav, Hero, Selected, Stack, Contact, Footer } from "./components/Sections";
-import { Work, Viewer } from "./components/Work";
+import { Work, Archive, Viewer } from "./components/Work";
 import { projects } from "./lib";
 
 export default function App() {
@@ -29,6 +29,7 @@ export default function App() {
         <Hero />
         <Selected onOpen={open} />
         <Work onOpen={open} />
+        <Archive onOpen={open} />
         <Stack />
         <Contact />
       </main>
